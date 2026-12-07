@@ -1,0 +1,5 @@
+FFmpeg 8.1.4 Windows x64 component
+==================================
+This component uses the GPL shared build with libx264.
+The GitHub release includes the encrypted Windows runtime, signed manifest,
+and exact FFmpeg and x264 source archives with the upstream build recipes.
